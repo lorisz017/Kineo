@@ -1,0 +1,70 @@
+LIBRERIE E COMPONENTI DI TERZE PARTI USATI DA KINEO
+
+Grazie a chi li ha creati. Ognuno resta sotto la propria licenza; i testi completi sono nei file accanto.
+
+
+LICENZA APACHE 2.0  (testo: Apache-2.0.txt)
+
+- Android Jetpack (AndroidX): Compose, Material 3, Room, Navigation, Media3 ExoPlayer, WorkManager, Glance, WebKit e altri
+  Copyright The Android Open Source Project
+- Compose Multiplatform
+  Copyright JetBrains s.r.o. e contributori
+- Kotlin, Coroutines, Serialization
+  Copyright JetBrains s.r.o. e contributori
+- OkHttp, Okio
+  Copyright Square, Inc.
+- Coil
+  Copyright Coil Contributors
+- Haze
+  Copyright Chris Banes
+- Accompanist
+  Copyright The Android Open Source Project
+- Guava
+  Copyright The Guava Authors
+- Stately
+  Copyright Touchlab, Inc.
+- Poko
+  Copyright Drew Hamilton
+- cache4k
+  Copyright Yang Chen, Reactive Circus
+- Dependency Injection for Java (javax.inject)
+  Copyright The JSR-330 Expert Group
+- Firebase Encoders, DataTransport (inclusi dalla libreria Chromecast; l'invio di statistiche è disattivato)
+  Copyright Google LLC
+- Icone Material (Material Symbols / Material Icons)
+  Copyright Google LLC
+
+
+LICENZA MIT  (testo: jsoup-MIT.txt)
+
+- jsoup 1.18.3
+  Copyright Jonathan Hedley
+
+
+LICENZA BSD A 3 CLAUSOLE  (testo: Protobuf-BSD-3.txt)
+
+- Protocol Buffers, incluso in Jetpack Glance
+  Copyright Google Inc.
+
+
+MOZILLA PUBLIC LICENSE 2.0  (testo: MPL-2.0.txt)
+
+- Public Suffix List, inclusa senza modifiche in OkHttp
+  Copyright Mozilla Foundation e contributori
+  Sorgente: https://publicsuffix.org/list/public_suffix_list.dat
+
+
+SIL OPEN FONT LICENSE 1.1  (testo: Unbounded-OFL.txt)
+
+- Font Unbounded (logo)
+  Copyright The Unbounded Project Authors
+
+
+ANDROID SOFTWARE DEVELOPMENT KIT LICENSE  (https://developer.android.com/studio/terms.html)
+
+- Google Play services: Cast, Cast Framework, Base, Basement, Flags, Tasks (per il Chromecast)
+  Copyright Google LLC
+  Componenti di terze parti contenuti: Google-Play-Services.txt
+
+
+Chromecast, Google Play e Android sono marchi di Google LLC. Kineo non è affiliata a Google né agli autori delle librerie.

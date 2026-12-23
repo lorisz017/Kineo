@@ -1,0 +1,113 @@
+<p align="center"><img src="immagini/logo.png" width="420" alt="Kineo"></p>
+
+<p align="center"><b>I tuoi film e le tue serie, in un'app sola. Senza pubblicità, senza account.</b></p>
+
+<p align="center">🇮🇹 Italiano · <a href="README.en.md">🇬🇧 English</a></p>
+
+<p align="center"><a href="https://github.com/lorisz017/Kineo/releases/latest"><b>⬇ Scarica Kineo per Android</b></a></p>
+
+---
+
+Kineo è un'app Android per telefono e tablet. Le indichi **un sito che contiene video** (la «Fonte») e lei lo trasforma in una libreria ordinata: locandine, trame, stagioni, episodi e un player curato, che riparte sempre da dove eri rimasto.
+
+<p align="center">
+  <img src="immagini/home.jpg" width="24%" alt="Home">
+  <img src="immagini/serie.jpg" width="24%" alt="Scheda di una serie">
+  <img src="immagini/episodi.jpg" width="24%" alt="Episodi">
+  <img src="immagini/film.jpg" width="24%" alt="Libreria dei film">
+</p>
+<p align="center"><img src="immagini/player.jpg" width="97%" alt="Il player con il pulsante Salta sigla"></p>
+
+<p align="center"><sub>Titoli, locandine e fotogrammi delle immagini sono inventati, disegnati apposta per questa pagina.</sub></p>
+
+## Prima di tutto: cos'è e cosa non è
+
+- **È uno strumento, non un catalogo.** Kineo non contiene film, serie, link né elenchi di siti. Appena installata è vuota: la Fonte la scegli tu.
+- **Non aggira le protezioni.** Un video protetto (DRM) non si può guardare nel player di Kineo né scaricare: l'app te lo dice, e al massimo ti lascia usare il player ufficiale del sito.
+- **Usala con contenuti che hai il diritto di vedere:** i tuoi video, opere di pubblico dominio, contenuti liberi o siti che ne permettono la visione. Leggi [Uso corretto](#uso-corretto).
+
+## Cosa sa fare
+
+**Cercare e scoprire**
+- Cerca film e serie nella tua Fonte, anche in più Fonti insieme e anche se sbagli qualche lettera.
+- Titoli, copertine, trame ed episodi arrivano dal sito, con consigli in base a quello che guardi.
+- Se un sito è fatto in modo insolito, «Impara il sito» ti guida in tre passi per mostrare a Kineo dove sono stagioni ed episodi.
+
+**Tenere il segno**
+- «Continua a guardare» al minuto esatto, visto e non visto, preferiti, «guarda più tardi».
+- Avviso quando esce un nuovo episodio delle serie che segui.
+- Backup completo in un solo file, da ripristinare anche su un altro telefono.
+
+**Guardare**
+- Qualità, audio, sottotitoli personalizzabili, velocità, schermo pieno.
+- **Salta sigla**: la segni una volta e Kineo la riconosce negli altri episodi.
+- Anteprime sulla barra, prossimo episodio automatico, blocco dello schermo, timer di spegnimento, gesti per luminosità e volume, finestrella sopra le altre app.
+- **Chromecast**, anche con lo schermo del telefono spento.
+
+<p align="center"><img src="immagini/barra.jpg" width="97%" alt="Anteprima sulla barra del player"></p>
+
+**Scaricare**
+- Film, episodi o stagioni intere, quando il sito lo consente: continua in sottofondo e riprende se cade la connessione.
+- Senza rete vedi subito quali episodi puoi guardare.
+
+**Sentirsi a casa**
+- Colore principale a scelta, 5 widget, scorciatoie sull'icona, grafica pensata anche per il tablet.
+- In **italiano e inglese**: al primo avvio segue il telefono, poi si cambia in *Impostazioni › Lingua dell'app*.
+
+<p align="center"><img src="immagini/tablet.jpg" width="97%" alt="Kineo su tablet"></p>
+
+## Come si installa
+
+Serve **Android 8.0 o successivo**.
+
+1. Dal telefono apri [l'ultima versione](https://github.com/lorisz017/Kineo/releases/latest) e scarica il file `.apk`.
+2. Aprilo. Android chiederà di consentire l'installazione da questa origine: è normale per le app fuori dal Play Store. Consenti, poi tocca **Installa**.
+3. Se Play Protect mostra un avviso perché non conosce l'app, controlla di averla scaricata da questa pagina prima di continuare.
+
+**Per aggiornarla** scarica il nuovo file e installalo sopra: libreria e progressi restano.
+
+> Scarica Kineo **solo da qui**. Le copie modificate non sono originali e potrebbero non essere sicure: l'app controlla la propria firma e, se è stata alterata, si rifiuta di partire.
+
+## Primi passi
+
+1. Apri il menu ☰ e tocca **Imposta la Fonte**: scrivi l'indirizzo del sito che vuoi usare.
+2. Vai in **Cerca**, scegli Film o Serie TV e scrivi il titolo.
+3. Apri la scheda e tocca **Guarda**. Da quel momento lo ritrovi in «Continua a guardare».
+
+Vuoi fare una prova con contenuti liberi? L'[Internet Archive](https://archive.org) raccoglie molti film di pubblico dominio.
+
+Puoi anche aggiungere un titolo a mano con **+**, oppure dal browser con *Condividi › Kineo*.
+
+## Limiti da conoscere
+
+- Ogni sito è fatto a modo suo: su alcuni Kineo riconosce tutto da sola, su altri serve «Impara il sito» o scegliere l'episodio dalla pagina, su altri ancora non funziona.
+- Se un sito cambia, qualcosa può smettere di funzionare fino all'aggiornamento successivo.
+- I video protetti da DRM non sono supportati.
+- Chromecast richiede i servizi Google e la stessa rete Wi-Fi per telefono e TV.
+
+## Privacy
+
+- Nessun account, nessuna pubblicità, nessun tracker.
+- Libreria, progressi e impostazioni restano sul tuo telefono. Li esporti solo tu, con il backup.
+- Kineo si collega ai siti che scegli tu, che come in un qualsiasi browser vedono la tua visita e possono usare i loro cookie.
+- Il componente Chromecast di Google si attiva solo se tocchi il pulsante per trasmettere.
+
+**Permessi:** Internet e stato della rete (leggere la Fonte, riconoscere il Wi-Fi), notifiche (download e nuovi episodi, facoltative), attività in sottofondo e avvio del telefono (finire i download, controllare i nuovi episodi, trasmettere alla TV). Kineo non chiede posizione, contatti, microfono o fotocamera.
+
+## Uso corretto
+
+Chi usa Kineo è responsabile dei siti e dei contenuti che apre. Prima di guardare o scaricare qualcosa controlla di averne il diritto e rispetta le condizioni del sito: alcuni, per esempio, non permettono di scaricare i video o di bloccare la pubblicità. L'autore non fornisce contenuti, non consiglia siti che violano il diritto d'autore e non dà assistenza per usarli.
+
+## Problemi e segnalazioni
+
+Apri una [segnalazione](https://github.com/lorisz017/Kineo/issues) spiegando cosa è successo, che telefono hai e la versione di Kineo (menu ☰ › Versione). *Menu ☰ › Diagnostica* contiene un registro utile, ma può includere gli indirizzi delle pagine aperte: rileggilo prima di pubblicarlo.
+
+Hai trovato un problema di sicurezza? Non descriverlo in pubblico: chiedi un contatto privato all'autore.
+
+## Licenza e crediti
+
+Kineo è un'opera di **Loris** ([github.com/lorisz017](https://github.com/lorisz017)). © 2026, tutti i diritti riservati.
+
+È gratuita e puoi condividerla così com'è, citando l'autore. **Non** puoi modificarla, copiarne il codice, ridistribuire versioni alterate o usarla a scopo commerciale. Il testo completo è in [LICENSE](LICENSE).
+
+Le librerie di terze parti restano sotto le loro licenze, elencate in [licenze](licenze/Elenco.txt) e nell'app, in *Menu ☰ › Licenze*. Android, Google Play e Chromecast sono marchi di Google LLC. Kineo non è affiliata a Google né ai siti aperti con l'app.

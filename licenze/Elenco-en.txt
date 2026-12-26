@@ -31,6 +31,8 @@ APACHE LICENSE 2.0  (text: Apache-2.0.txt)
   Copyright The JSR-330 Expert Group
 - Firebase Encoders, DataTransport (included by the Chromecast library; sending statistics is disabled)
   Copyright Google LLC
+- hls.js 1.5.20 (the page opened on the TV)
+  Copyright Dailymotion and the hls.js contributors
 - Material icons (Material Symbols / Material Icons)
   Copyright Google LLC
 
@@ -39,6 +41,8 @@ MIT LICENSE  (text: jsoup-MIT.txt)
 
 - jsoup 1.18.3
   Copyright Jonathan Hedley
+- core-js 3.39.0 (the page opened on the TV, for old browsers)
+  Copyright (c) 2014-2024 Denis Pushkarev
 
 
 3-CLAUSE BSD LICENSE  (text: Protobuf-BSD-3.txt)

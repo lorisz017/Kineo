@@ -30,11 +30,14 @@ Kineo is an Android app for phones and tablets. You point it at **a website that
 
 **Search and discover**
 - Search movies and series on your Source, even on several Sources at once and even with a few typos.
+- **Voice search**, on your Source and in your library.
 - Titles, covers, plots and episodes come from the site, with recommendations based on what you watch.
-- If a site is built in an unusual way, “Teach this site” guides you through three steps to show Kineo where seasons and episodes are.
+- If a site is built in an unusual way, “Teach this site” guides you through three steps to show Kineo where seasons and episodes are. You can **send what it has learned to a friend** with a small file.
+- If only the ending of the site's address changes and the old one redirects to the new one, Kineo notices and updates everything.
 
 **Keep track**
 - “Continue watching” to the exact minute, watched and unwatched, favourites, “watch later”.
+- **Saved moments**: set a scene aside with one tap and find it again with its picture.
 - An alert when a new episode of a series you follow comes out.
 - A complete backup in a single file, which you can restore on another phone too.
 
@@ -43,6 +46,7 @@ Kineo is an Android app for phones and tablets. You point it at **a website that
 - **Skip intro**: mark it once and Kineo recognises it in the other episodes.
 - Previews on the seek bar, automatic next episode, screen lock, sleep timer, brightness and volume gestures, a small window on top of other apps.
 - **Chromecast**, even with the phone's screen off.
+- **On a TV without Chromecast** <kbd>BETA</kbd>: the TV's browser is enough. Tap the TV button on the Home, open [kineotv.pages.dev](https://kineotv.pages.dev) on the TV, type the code and confirm on your phone. On the TV you'll find your Home, the search and the titles: choose what to watch from the TV or from the phone, as you like.
 
 <p align="center"><img src="immagini/barra-en.jpg" width="97%" alt="Preview on the player's seek bar"></p>
 
@@ -55,6 +59,8 @@ Kineo is an Android app for phones and tablets. You point it at **a website that
 - In **Italian and English**: on first launch it uses Italian if your phone is in Italian, English otherwise. You can change it in *Settings › App language*.
 
 <p align="center"><img src="immagini/tablet-en.jpg" width="97%" alt="Kineo on a tablet"></p>
+
+Want to know what's solid and what's still settling in? See the **[status of the features](STATO-FUNZIONI.en.md)**.
 
 ## How to install
 
@@ -84,12 +90,15 @@ You can also add a title by hand with **+**, or from the browser with *Share ›
 - If a site changes, something may stop working until the next update.
 - DRM-protected videos are not supported.
 - Chromecast needs Google services and the phone and TV on the same Wi-Fi network.
+- Watching through the TV's browser is in **beta**: phone and TV must be on the same network, and every TV has its own browser. On some, especially older ones, it may not start.
 
 ## Privacy
 
 - No account, no ads, no trackers.
 - Library, progress and settings stay on your phone. Only you export them, with the backup.
 - Kineo connects to the sites you choose. As in any browser, they see your visit and may use their own cookies.
+- With the TV's browser, videos go from the phone to the TV inside your network. The site kineotv.pages.dev is only used to type the code, which contains the phone's address on your home network.
+- Voice search uses the phone's speech recognition (usually Google's): Kineo only receives the written words.
 - Google's Chromecast component only starts if you tap the cast button.
 
 **Permissions:** Internet and network state (reading the Source, detecting Wi-Fi), notifications (downloads and new episodes, optional), background activity and phone start-up (finishing downloads, checking for new episodes, casting to the TV). Kineo doesn't ask for location, contacts, microphone or camera.

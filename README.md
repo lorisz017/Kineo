@@ -60,6 +60,25 @@ Kineo è un'app Android per telefono e tablet. Le indichi **un sito che contiene
 
 <p align="center"><img src="immagini/tablet.jpg" width="97%" alt="Kineo su tablet"></p>
 
+## Novità della versione 1.6
+
+**Nuovo**
+- **Guarda sulla TV senza Chromecast (beta)**: basta il browser della TV. Collegata, mostra la tua Home, la ricerca e le schede: scegli dalla TV o dal telefono.
+- **Momenti salvati**: metti da parte una scena con un tocco e riparti da lì quando vuoi.
+- **Ricerca a voce**, nella Fonte e nella tua libreria.
+- **Siti imparati da condividere**: insegni un sito a Kineo una volta e lo mandi a un amico con un piccolo file.
+
+**Migliorato**
+- Se la Fonte cambia indirizzo Kineo lo controlla a ogni apertura. Se cambia anche nome, ti chiede se è lo stesso sito e sposta tutto.
+- Le copertine dei risultati arrivano anche scorrendo, e quelle già viste ricompaiono subito.
+- Meno richieste ai siti: quello che stai guardando ha la precedenza, il resto si legge con calma.
+- Se una pagina non si apre Kineo te lo dice, invece di caricare all'infinito.
+
+**Corretto**
+- I video scaricati si vedono anche con Chromecast.
+- «Togli da Continua a guardare» toglie davvero il titolo e conserva i progressi.
+- L'avviso dei nuovi episodi conta solo quelli usciti davvero.
+
 Vuoi sapere cosa è solido e cosa è ancora in rodaggio? Guarda lo **[stato delle funzioni](STATO-FUNZIONI.md)**.
 
 ## Come si installa

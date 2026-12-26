@@ -60,6 +60,25 @@ Kineo is an Android app for phones and tablets. You point it at **a website that
 
 <p align="center"><img src="immagini/tablet-en.jpg" width="97%" alt="Kineo on a tablet"></p>
 
+## What's new in version 1.6
+
+**New**
+- **Watch on a TV without Chromecast (beta)**: the TV's browser is enough. Once connected it shows your Home, search and titles: choose from the TV or from the phone.
+- **Saved moments**: set a scene aside with one tap and play from there whenever you like.
+- **Voice search**, on the Source and in your library.
+- **Learned sites you can share**: teach Kineo a site once and send it to a friend with a small file.
+
+**Improved**
+- Kineo checks every time you open it whether the Source has moved to a new address. If its name changes too, it asks whether it's the same site and moves everything.
+- Covers in the results also arrive while scrolling, and the ones you've already seen come back at once.
+- Fewer requests to sites: what you're looking at goes first, the rest is read slowly.
+- If a page doesn't open Kineo tells you, instead of loading forever.
+
+**Fixed**
+- Downloaded videos also play through Chromecast.
+- “Remove from Continue watching” really removes the title and keeps your progress.
+- The new episode alert only counts episodes that have really come out.
+
 Want to know what's solid and what's still settling in? See the **[status of the features](STATO-FUNZIONI.en.md)**.
 
 ## How to install

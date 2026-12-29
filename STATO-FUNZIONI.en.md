@@ -36,7 +36,7 @@ Updated for **version 1.7**.
 | Backup and restore | ✅ | Everything except downloaded videos |
 | Widgets and shortcuts | ✅ | |
 | Liquid glass bar | 🆕 | Full effect from Android 13, only the magnification before that |
-| Automatic updates | 🆕 | You always confirm the installation yourself |
+| Automatic updates | ✅ | From 1.7 on. You always confirm the installation yourself |
 
 ## Watch
 
@@ -62,7 +62,7 @@ Updated for **version 1.7**.
 
 ## Ideas for the future
 
-These aren't promises, just things we're thinking about: profiles for several people, TVs found automatically on the network, subtitles from your own file, personal collections.
+These aren't promises, just things we're thinking about: personal collections, statistics about what you watch, TVs found automatically on the network.
 
 ---
 

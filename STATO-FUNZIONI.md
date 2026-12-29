@@ -36,7 +36,7 @@ Aggiornato alla **versione 1.7**.
 | Backup e ripristino | ✅ | Tutto tranne i video scaricati |
 | Widget e scorciatoie | ✅ | |
 | Barra di vetro liquido | 🆕 | Effetto completo da Android 13, prima solo l'ingrandimento |
-| Aggiornamenti automatici | 🆕 | L'installazione la confermi sempre tu |
+| Aggiornamenti automatici | ✅ | Dalla 1.7 in poi. L'installazione la confermi sempre tu |
 
 ## Guardare
 
@@ -62,7 +62,7 @@ Aggiornato alla **versione 1.7**.
 
 ## Idee per il futuro
 
-Non sono promesse, ma cose a cui stiamo pensando: profili per più persone, TV trovate da sole in rete, sottotitoli da un tuo file, raccolte personali.
+Non sono promesse, ma cose a cui stiamo pensando: raccolte personali, statistiche su quello che guardi, TV trovate da sole in rete.
 
 ---
 

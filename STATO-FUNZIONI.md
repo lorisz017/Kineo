@@ -2,7 +2,7 @@
 
 <p>🇮🇹 Italiano · <a href="STATO-FUNZIONI.en.md">🇬🇧 English</a> · <a href="README.md">← Torna alla pagina di Kineo</a></p>
 
-Aggiornato alla **versione 1.6**.
+Aggiornato alla **versione 1.7**.
 
 | Segno | Vuol dire |
 |---|---|
@@ -18,10 +18,10 @@ Aggiornato alla **versione 1.6**.
 |---|---|---|
 | Ricerca nella Fonte, anche con errori di battitura | ✅ | |
 | Ricerca su più Fonti insieme | ✅ | |
-| Ricerca a voce | 🆕 | Serve il riconoscimento vocale del telefono, di solito l'app Google |
+| Ricerca a voce | ✅ | Serve il riconoscimento vocale del telefono, di solito l'app Google |
 | Copertine, trame, stagioni ed episodi presi dal sito | 🔧 | Dipende da come è fatto il sito |
 | «Impara il sito» (serie TV) | ✅ | Per i siti che Kineo non capisce da sola |
-| Mandare a un amico i siti imparati | 🆕 | |
+| Mandare a un amico i siti imparati | ✅ | Il file si apre direttamente da WhatsApp |
 | Il sito cambia solo l'estensione (.com, .it…) | ✅ | Kineo lo segue da sola se il vecchio indirizzo rimanda al nuovo |
 | Il sito cambia nome | 🆕 | Aggiungi il nuovo indirizzo: Kineo ti chiede se è lo stesso sito e sposta i titoli |
 | Consigli in base a quello che guardi | 🔧 | Migliorano guardando; servono siti che scrivono generi e trame |
@@ -31,10 +31,12 @@ Aggiornato alla **versione 1.6**.
 | Funzione | Stato | Note |
 |---|---|---|
 | Continua a guardare, visti, preferiti, «guarda più tardi» | ✅ | |
-| Momenti salvati | 🆕 | |
+| Momenti salvati | ✅ | |
 | Avviso dei nuovi episodi | ✅ | Controlla ogni 8 ore circa: decide Android il momento esatto |
 | Backup e ripristino | ✅ | Tutto tranne i video scaricati |
 | Widget e scorciatoie | ✅ | |
+| Barra di vetro liquido | 🆕 | Effetto completo da Android 13, prima solo l'ingrandimento |
+| Aggiornamenti automatici | 🆕 | L'installazione la confermi sempre tu |
 
 ## Guardare
 

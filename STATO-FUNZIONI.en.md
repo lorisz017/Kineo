@@ -2,7 +2,7 @@
 
 <p><a href="STATO-FUNZIONI.md">🇮🇹 Italiano</a> · 🇬🇧 English · <a href="README.en.md">← Back to the Kineo page</a></p>
 
-Updated for **version 1.6**.
+Updated for **version 1.7**.
 
 | Sign | Meaning |
 |---|---|
@@ -18,10 +18,10 @@ Updated for **version 1.6**.
 |---|---|---|
 | Search on the Source, even with typos | ✅ | |
 | Search on several Sources at once | ✅ | |
-| Voice search | 🆕 | Needs the phone's speech recognition, usually the Google app |
+| Voice search | ✅ | Needs the phone's speech recognition, usually the Google app |
 | Covers, plots, seasons and episodes taken from the site | 🔧 | Depends on how the site is built |
 | “Teach this site” (TV series) | ✅ | For sites Kineo can't work out by itself |
-| Sending learned sites to a friend | 🆕 | |
+| Sending learned sites to a friend | ✅ | The file opens straight from WhatsApp |
 | The site changes only its ending (.com, .it…) | ✅ | Kineo follows it by itself if the old address redirects to the new one |
 | The site changes its name | 🆕 | Add the new address: Kineo asks whether it's the same site and moves the titles |
 | Recommendations based on what you watch | 🔧 | They get better as you watch; they need sites that state genres and plots |
@@ -31,10 +31,12 @@ Updated for **version 1.6**.
 | Feature | Status | Notes |
 |---|---|---|
 | Continue watching, watched, favourites, “watch later” | ✅ | |
-| Saved moments | 🆕 | |
+| Saved moments | ✅ | |
 | New episode alerts | ✅ | Checked about every 8 hours: Android decides exactly when |
 | Backup and restore | ✅ | Everything except downloaded videos |
 | Widgets and shortcuts | ✅ | |
+| Liquid glass bar | 🆕 | Full effect from Android 13, only the magnification before that |
+| Automatic updates | 🆕 | You always confirm the installation yourself |
 
 ## Watch
 

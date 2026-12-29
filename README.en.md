@@ -55,12 +55,24 @@ Kineo is an Android app for phones and tablets. You point it at **a website that
 - With no network you can see at once which episodes you can watch.
 
 **Make it yours**
+- Liquid glass bar: tap a section or drag the lens.
+- It updates itself, whenever you want.
 - A main colour of your choice, 5 widgets, icon shortcuts, a layout designed for tablets too.
 - In **Italian and English**: on first launch it uses Italian if your phone is in Italian, English otherwise. You can change it in *Settings › App language*.
 
 <p align="center"><img src="immagini/tablet-en.jpg" width="97%" alt="Kineo on a tablet"></p>
 
-## What's new in version 1.6
+## What's new in version 1.7
+
+**New**
+- **Automatic updates**: when a new version comes out Kineo downloads it, shows you what's new and opens the installer. You tap Install, and the file deletes itself.
+- **Liquid glass bar**: drag your finger along the bottom bar and a lens follows it, magnifying and bending the icons. With rainbow reflections from Android 13.
+
+**Improved**
+- The bar is more compact and its glass is clearer, on phones and tablets.
+- Every notice at the top has its own icon, so you can tell at once what it's about.
+
+<details><summary>What's new in version 1.6</summary>
 
 **New**
 - **Watch on a TV without Chromecast (beta)**: the TV's browser is enough. Once connected it shows your Home, search and titles: choose from the TV or from the phone.
@@ -79,6 +91,8 @@ Kineo is an Android app for phones and tablets. You point it at **a website that
 - “Remove from Continue watching” really removes the title and keeps your progress.
 - The new episode alert only counts episodes that have really come out.
 
+</details>
+
 Want to know what's solid and what's still settling in? See the **[status of the features](STATO-FUNZIONI.en.md)**.
 
 ## How to install
@@ -89,7 +103,8 @@ You need **Android 8.0 or later**.
 2. Open it. Android will ask you to allow installation from this source: that's normal for apps outside the Play Store. Allow it, then tap **Install**.
 3. If Play Protect shows a warning because it doesn't know the app, make sure you downloaded it from this page before continuing.
 
-**To update**, download the new file and install it over the old one: library and progress stay.
+**Updates.** From version 1.7 Kineo does it all: it downloads the new version from this page, checks that it's the genuine one and asks you to install it. In *Settings › Updates* you can limit them to Wi-Fi or turn them off.
+**Do you have 1.6 or earlier?** This time download the file and install it over the old one: library and progress stay.
 
 > Download Kineo **only from here**. Modified copies aren't genuine and may not be safe: the app checks its own signature and refuses to start if it has been altered.
 
@@ -115,12 +130,13 @@ You can also add a title by hand with **+**, or from the browser with *Share ›
 
 - No account, no ads, no trackers.
 - Library, progress and settings stay on your phone. Only you export them, with the backup.
+- For updates Kineo asks GitHub which version is the latest: it sends nothing of yours, but GitHub sees the connection just like when you open this page. You can turn it off.
 - Kineo connects to the sites you choose. As in any browser, they see your visit and may use their own cookies.
 - With the TV's browser, videos go from the phone to the TV inside your network. The site kineotv.pages.dev is only used to type the code, which contains the phone's address on your home network.
 - Voice search uses the phone's speech recognition (usually Google's): Kineo only receives the written words.
 - Google's Chromecast component only starts if you tap the cast button.
 
-**Permissions:** Internet and network state (reading the Source, detecting Wi-Fi), notifications (downloads and new episodes, optional), background activity and phone start-up (finishing downloads, checking for new episodes, casting to the TV). Kineo doesn't ask for location, contacts, microphone or camera.
+**Permissions:** Internet and network state (reading the Source, detecting Wi-Fi), notifications (downloads and new episodes, optional), background activity and phone start-up (finishing downloads, checking for new episodes, casting to the TV), installing apps (only for its own updates: Android asks you the first time). Kineo doesn't ask for location, contacts, microphone or camera.
 
 ## Proper use
 
